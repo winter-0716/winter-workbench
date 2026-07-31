@@ -1,0 +1,22 @@
+{
+  "name": "winter 工作台",
+  "short_name": "winter",
+  "description": "每日精进工作台 - 健身/英语/IPO/证券/沟通/新闻/账户",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1f3a2e",
+  "theme_color": "#1f3a2e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
