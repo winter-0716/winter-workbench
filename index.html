@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>winter 工作台 · 每日精进</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone-frame">
+    <!-- 顶部状态栏 -->
+    <div class="status-bar">
+      <span class="time" id="statusTime">10:13</span>
+      <span class="status-icons">
+        <span class="dot"></span>
+        <span class="wifi"></span>
+        <span class="battery">88</span>
+      </span>
+    </div>
+
+    <!-- 顶部导航栏 -->
+    <div class="top-bar">
+      <button class="top-back" id="topBack" aria-label="返回">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M15 18l-6-6 6-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="top-title" id="topTitle">健身塑形</div>
+      <div class="top-right" id="topRight"></div>
+    </div>
+
+    <!-- 主体：左侧导航 + 右侧内容 -->
+    <div class="layout">
+      <!-- 左侧深墨绿侧边栏 -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-profile">
+          <div class="avatar">星</div>
+          <div class="profile-name">winter 工作台</div>
+          <div class="profile-sub">Winter Daily</div>
+        </div>
+        <nav class="nav-list" id="navList">
+          <!-- JS 动态渲染 -->
+        </nav>
+        <div class="sidebar-footer">
+          <div class="footer-card">
+            <div class="footer-title">坚持就是胜利</div>
+            <div class="footer-sub" id="streakText">已坚持 0 天</div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- 右侧主内容区 -->
+      <main class="content" id="content">
+        <!-- JS 动态渲染 -->
+      </main>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
