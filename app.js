@@ -53,7 +53,7 @@ function saveState() {
 }
 
 /* ---- 日期索引计算 ---- */
-// 根据 2026-07-31 取当天对应的内容索引（7 天循环）
+// 基础日：2026-07-31（周五）对应 Day 0，之后每 7 天循环一次
 function getDayIndex() {
   const base = new Date('2026-07-31').getTime();
   const now = new Date();

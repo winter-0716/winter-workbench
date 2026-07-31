@@ -48,7 +48,7 @@ const ICON = {
  * ========================================================= */
 const FITNESS_PLANS = [
   {
-    day: 'Day 1', date: '周一', totalKcal: 1850,
+    day: 'Day 1', date: '周五', totalKcal: 1850,
     summary: '高蛋白中碳水，激活代谢',
     meals: [
       { type: '早餐', icon: 'sun', color: '#FFE0B2',
@@ -70,7 +70,7 @@ const FITNESS_PLANS = [
     ],
   },
   {
-    day: 'Day 2', date: '周二', totalKcal: 1800,
+    day: 'Day 2', date: '周六', totalKcal: 1800,
     summary: '中等蛋白，强化蔬菜纤维',
     meals: [
       { type: '早餐', icon: 'sun', color: '#FFE0B2',
@@ -92,7 +92,7 @@ const FITNESS_PLANS = [
     ],
   },
   {
-    day: 'Day 3', date: '周三', totalKcal: 1880,
+    day: 'Day 3', date: '周日', totalKcal: 1880,
     summary: '高碳水日，训练后补给',
     meals: [
       { type: '早餐', icon: 'sun', color: '#FFE0B2',
@@ -114,7 +114,7 @@ const FITNESS_PLANS = [
     ],
   },
   {
-    day: 'Day 4', date: '周四', totalKcal: 1820,
+    day: 'Day 4', date: '周一', totalKcal: 1820,
     summary: '均衡日，主打海鱼与根茎',
     meals: [
       { type: '早餐', icon: 'sun', color: '#FFE0B2',
@@ -136,7 +136,7 @@ const FITNESS_PLANS = [
     ],
   },
   {
-    day: 'Day 5', date: '周五', totalKcal: 1860,
+    day: 'Day 5', date: '周二', totalKcal: 1860,
     summary: '增肌日，高蛋白补给',
     meals: [
       { type: '早餐', icon: 'sun', color: '#FFE0B2',
@@ -158,7 +158,7 @@ const FITNESS_PLANS = [
     ],
   },
   {
-    day: 'Day 6', date: '周六', totalKcal: 1900,
+    day: 'Day 6', date: '周三', totalKcal: 1900,
     summary: '家庭日，兼顾口感与均衡',
     meals: [
       { type: '早餐', icon: 'sun', color: '#FFE0B2',
@@ -180,7 +180,7 @@ const FITNESS_PLANS = [
     ],
   },
   {
-    day: 'Day 7', date: '周日', totalKcal: 1780,
+    day: 'Day 7', date: '周四', totalKcal: 1780,
     summary: '轻食日，给肠胃放个假',
     meals: [
       { type: '早餐', icon: 'sun', color: '#FFE0B2',
